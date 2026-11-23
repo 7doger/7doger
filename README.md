@@ -6,7 +6,6 @@
 
 - 🎮 最近在玩 [绝区零](https://zzz.mihoyo.com) / 
               [三角洲](https://df.qq.com)
-- 🤔 目前主业 [QWQCloud](https://www.qwqcloud.com/) 
 - 💡 我会在 [Bilibili](https://space.bilibili.com/12574988) 和 [AcFun](https://www.acfun.cn/u/8194778) 上发布视频和更新动态：@神秘列车长
 - 💬 可以通过 邮件 或 [TG](#) 联系我
 
