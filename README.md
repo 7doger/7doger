@@ -1,5 +1,5 @@
 <!-- ══════════ 顶部横幅 ══════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20,30&height=200&section=header&text=7doger&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%3C%2F%20code%20%2F%3E%20%20%C2%B7%20%20Code%20%7C%20Coffee%20%7C%20Chaos&descAlignY=60&descSize=18&descColor=9fd0ff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,12,20,30&height=200&section=header&text=7doger&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Code%20%C2%B7%20Coffee%20%C2%B7%20Chaos&descAlignY=60&descSize=18"/>
 
 <div align="center">
 
