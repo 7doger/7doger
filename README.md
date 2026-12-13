@@ -41,13 +41,7 @@
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=7doger&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=C9D1D9"/>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=7doger&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=-1" alt="Trophies"/>
-</p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=7doger&bg_color=0D1117&color=58A6FF&line=58A6FF&point=C9D1D9&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
-</p>
 
 <!-- 贪吃蛇动画：深浅色自适应，由 snake.yml 每天生成 -->
 <p align="center">
